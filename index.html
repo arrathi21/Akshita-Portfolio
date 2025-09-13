@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Akshita Rathi — Portfolio</title>
+<meta name="description" content="Akshita Rathi — Functional Analyst | Finance & Business Analytics | Projects: DCF Valuation, Twitter Sentiment, Efficient Frontier, Loan Data Analysis" />
+<meta name="author" content="Akshita Rathi" />
+<!-- Simple Google font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#0f1724; --card:#0b1220; --accent:#6ee7b7; --muted:#94a3b8; --glass: rgba(255,255,255,0.04);
+--maxw:1100px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+margin:0; font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+background:linear-gradient(180deg,#071028 0%, #041426 100%); color:#e6eef6;
+-webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+line-height:1.45;
+}
+.container{max-width:var(--maxw); margin:40px auto; padding:24px;}
+header{display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:28px;}
+.brand{display:flex; align-items:center; gap:14px;}
+.avatar{
+width:72px; height:72px; border-radius:12px; background:linear-gradient(135deg,var(--accent),#60a5fa);
+display:flex;align-items:center;justify-content:center;font-weight:700;color:#032; font-size:24px;
+box-shadow:0 6px 20px rgba(5,10,20,0.6);
+}
+h1{margin:0; font-size:20px}
+.sub{color:var(--muted); font-size:13px}
+nav{display:flex; gap:10px; align-items:center}
+.btn{background:var(--glass); color:var(--accent); padding:10px 14px; border-radius:10px; font-weight:600; text-decoration:none; border:1px solid rgba(255,255,255,0.04)}
+.btn.secondary{background:transparent; color:#cfe9ff; border:1px solid rgba(255,255,255,0.06)}
+main{display:grid; grid-template-columns: 1fr 360px; gap:28px; align-items:start;}
+@media (max-width:900px){ main{grid-template-columns:1fr} .right{order:2} header{flex-direction:column; align-items:flex-start} }
+
+/* Left column */
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:14px; padding:20px; box-shadow:0 6px 30px rgba(2,6,23,0.6); border:1px solid rgba(255,255,255,0.03)}
+.hero{display:flex; gap:18px; align-items:center}
+.hero h2{margin:0; font-size:22px}
+.hero p{margin:6px 0 0; color:var(--muted)}
+.links{display:flex; gap:10px; margin-top:12px}
+.meta{display:flex; gap:12px; flex-wrap:wrap; color:var(--muted); margin-top:14px; font-size:14px}
+
+/* Experience / Projects */
+.section-title{display:flex; justify-content:space-between; align-items:center; margin-bottom:8px}
+.experience-item{margin-bottom:14px}
+.role{font-weight:700}
+.muted{color:var(--muted); font-size:14px}
+.projects{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
+@media (max-width:700px){ .projects{grid-template-columns:1fr} }
+
+.project{
+padding:12px; border-radius:10px; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.03);
+}
+.proj-title{font-weight:700; margin-bottom:6px}
+.skills-list{display:flex; gap:8px; flex-wrap:wrap}
+.tag{background:rgba(255,255,255,0.03); padding:6px 8px; border-radius:8px; color:var(--muted); font-size:13px; border:1px solid rgba(255,255,255,0.02)}
+
+/* Right column */
+.right{position:relative}
+.contact-box{display:flex; flex-direction:column; gap:12px}
+.contact-row{display:flex; gap:8px; align-items:center}
+.contact-row a{color:#dff4ff; text-decoration:none}
+.download{display:inline-block; padding:10px 12px; border-radius:10px; background:linear-gradient(90deg,var(--accent),#60a5fa); color:#042; font-weight:700; text-decoration:none}
+
+footer{margin-top:32px; text-align:center; color:var(--muted); font-size:13px}
+
+/* small utilities */
+.muted-block{color:var(--muted)}
+.divider{height:1px; background:rgba(255,255,255,0.02); margin:12px 0; border-radius:2px}
+.filter{display:flex; gap:8px; flex-wrap:wrap}
+.filter button{background:transparent; border:1px solid rgba(255,255,255,0.04); color:var(--muted); padding:6px 8px; border-radius:8px; cursor:pointer}
+.filter button.active{border-color:var(--accent); color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="brand">
+<div class="avatar">AR</div>
+<div>
+<h1>Akshita Rathi</h1>
+<div class="sub">Functional Analyst • Finance & Business Analytics • Bengaluru</div>
+</div>
+</div>
+<nav>
+<a class="btn" href="#projects">Projects</a>
+<a class="btn" href="#experience">Experience</a>
+<a class="btn secondary" href="#contact">Contact</a>
+<a class="btn" href="resume.pdf" target="_blank" rel="noopener">Download CV</a>
+</nav>
+</header>
+
+<main>
+<!-- LEFT -->
+<div>
+<section class="card hero">
+<div style="flex:1">
+<h2>Hi — I'm Akshita</h2>
+<p>A Functional Analyst with hands-on experience in Oracle Cloud projects at Deloitte and prior experience in financial advisory. I build financial models, data science models, and dashboards to make decisions actionable.</p>
+
+<div class="links" aria-hidden="false">
+<a class="btn" href="mailto:akshita.rathi.pw@gmail.com">Email</a>
+<a class="btn" href="https://www.linkedin.com/in/akshita-rathi/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="#projects">See Projects</a>
+</div>
+
+<div class="meta" style="margin-top:16px">
+<div>📍 Bengaluru</div>
+<div>📞 94137 14522</div>
+<div>✉️ akshita.rathi.pw@gmail.com</div>
+</div>
+</div>
+</section>
+
+<section id="experience" class="card" style="margin-top:18px">
+<div class="section-title"><h3>Experience</h3></div>
+
+<div class="experience-item">
+<div class="role">Functional Analyst — Deloitte (Sep 2024 — Present)</div>
+<div class="muted">Bengaluru</div>
+<p class="muted-block">Managing Oracle Cloud Application projects, delivering sprint tasks, conducting client demos and maintaining JIRA to track work and client issues. (Source: resume). :contentReference[oaicite:1]{index=1}</p>
+</div>
+
+<div class="experience-item">
+<div class="role">Wealthpreneure Associate — Bajaj Capital Ltd. (May–Jul 2023)</div>
+<div class="muted">Gurgaon</div>
+<p class="muted-block">Handled client onboarding, KYC, SIP/lump-sum investments and delivered tailored financial planning & advisory. :contentReference[oaicite:2]{index=2}</p>
+</div>
+</section>
+
+<section id="projects" class="card" style="margin-top:18px">
+<div class="section-title">
+<h3>Projects</h3>
+<div class="filter" role="tablist" aria-label="Project filters">
+<button class="active" data-filter="all">All</button>
+<button data-filter="finance">Finance</button>
+<button data-filter="ml">Machine Learning</button>
+<button data-filter="eda">EDA</button>
+</div>
+</div>
+
+<div class="projects" style="margin-top:12px">
+<div class="project" data-tags="finance">
+<div class="proj-title">L&T Technology — Financials & DCF Valuation</div>
+<div class="muted">Financial Modeling</div>
+<p>Comprehensive financial statement analysis and DCF valuation; used adjusted beta 0.97 due to absence of debt and found intrinsic value vs market price. :contentReference[oaicite:3]{index=3}</p>
+<div class="skills-list"><span class="tag">DCF</span><span class="tag">Financial Modeling</span><span class="tag">Excel</span></div>
+</div>
+
+<div class="project" data-tags="ml">
+<div class="proj-title">Twitter Sentiment Analysis</div>
+<div class="muted">Polarity Detection</div>
+<p>Processed ~38,932 rows; trained model (sklearn) with 90/10 split reaching ~88.9% accuracy; classification & polarity detection. :contentReference[oaicite:4]{index=4}</p>
+<div class="skills-list"><span class="tag">Python</span><span class="tag">sklearn</span><span class="tag">NLP</span></div>
+</div>
+
+<div class="project" data-tags="finance">
+<div class="proj-title">Efficient Frontier Analysis</div>
+<div class="muted">Diversified Portfolio</div>
+<p>Used 7 years of weekly prices for 5 companies; computed annualized returns, risk and plotted efficient frontier with 5000 simulated portfolios. :contentReference[oaicite:5]{index=5}</p>
+<div class="skills-list"><span class="tag">Portfolio Theory</span><span class="tag">Python</span><span class="tag">Risk</span></div>
+</div>
+
+<div class="project" data-tags="eda">
+<div class="proj-title">Loan Data Analysis</div>
+<div class="muted">EDA & Regression</div>
+<p>Exploratory data analysis on Kaggle dataset, trained multiple regression with dummy variables and checked for overfitting; built dashboard visualizations. :contentReference[oaicite:6]{index=6}</p>
+<div class="skills-list"><span class="tag">EDA</span><span class="tag">Regression</span><span class="tag">Tableau/PowerBI</span></div>
+</div>
+</div>
+</section>
+
+<section id="education" class="card" style="margin-top:18px">
+<div class="section-title"><h3>Education</h3></div>
+<div style="margin-top:8px">
+<div class="role">MBA — Jaipuria Institute of Management, Noida (2022–2024)</div>
+<div class="muted">Major: Finance & Business Analytics • Awards: Academic Excellence — Machine Learning & BI</div>
+<div style="height:8px"></div>
+<div class="role">B.Com — Sophia Girls College, Ajmer (2018–2021)</div>
+<div class="muted">Major: Finance & Accounting</div>
+</div>
+</section>
+</div>
+
+<!-- RIGHT -->
+<aside class="right">
+<div class="card contact-box">
+<h3>Contact</h3>
+<div class="contact-row"><strong>Email:</strong> <a href="mailto:akshita.rathi.pw@gmail.com">akshita.rathi.pw@gmail.com</a></div>
+<div class="contact-row"><strong>Phone:</strong> <span>+91 94137 14522</span></div>
+<div class="contact-row"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/akshita-rathi/" target="_blank" rel="noopener">linkedin.com/in/akshita-rathi</a></div>
+
+<div class="divider"></div>
+
+<div>
+<a class="download" href="resume.pdf" target="_blank" rel="noopener">Download Resume (PDF)</a>
+</div>
+
+<div class="divider"></div>
+
+<h4>Skills</h4>
+<div class="skills-list" style="margin-top:8px">
+<span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Excel</span><span class="tag">Financial Modeling</span>
+</div>
+
+<div class="divider"></div>
+
+<h4>Certifications & Languages</h4>
+<div class="muted-block" style="font-size:14px; margin-top:8px">
+J.P. Morgan — Investment Banking Virtual Experience; Cisco — Intro to Data Science; SQL Training (EY).<br>
+Languages: English (Proficient), Hindi (Native), French (Intermediate). :contentReference[oaicite:7]{index=7}
+</div>
+
+<div class="divider"></div>
+
+<h4 id="contact">Quick message</h4>
+<form onsubmit="event.preventDefault(); window.location='mailto:akshita.rathi.pw@gmail.com?subject='+encodeURIComponent(document.getElementById('subject').value)+'&body='+encodeURIComponent(document.getElementById('message').value);">
+<input id="subject" placeholder="Subject" style="width:100%; padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); margin-bottom:8px; background:transparent; color:inherit">
+<textarea id="message" placeholder="Message" rows="4" style="width:100%; padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit"></textarea>
+<div style="margin-top:8px; display:flex; gap:8px">
+<button class="btn" type="submit">Send</button>
+<a class="btn secondary" href="mailto:akshita.rathi.pw@gmail.com">Email Directly</a>
+</div>
+</form>
+</div>
+
+<div style="height:18px"></div>
+<div class="card">
+<h4>Quick links</h4>
+<div style="margin-top:8px; display:flex; flex-direction:column; gap:8px">
+<a class="btn" href="https://www.linkedin.com/in/akshita-rathi/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn secondary" href="#projects">Projects</a>
+<a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+</div>
+</div>
+</aside>
+</main>
+
+<footer>
+Built from resume content. Want changes? I can update layout, palette, or add blog/portfolio pages. :contentReference[oaicite:8]{index=8}
+</footer>
+</div>
+
+<script>
+// Project filter logic
+document.querySelectorAll('.filter button').forEach(btn=>{
+btn.addEventListener('click', ()=>{
+document.querySelectorAll('.filter button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+const f = btn.dataset.filter;
+document.querySelectorAll('.project').forEach(p=>{
+if(f === 'all') { p.style.display = 'block'; return; }
+const tags = p.dataset.tags || '';
+p.style.display = tags.includes(f) ? 'block' : 'none';
+})
+})
+});
+// Smooth scrolling for nav links
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+a.addEventListener('click', e=>{
+const target = document.querySelector(a.getAttribute('href'));
+if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+})
+});
+</script>
+</body>
+</html>
